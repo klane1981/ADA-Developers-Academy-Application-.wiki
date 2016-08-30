@@ -35,7 +35,14 @@ Novosibirsk State University, Akademgordok, Novosibirsk, Russia.................
 * Educate employees and employers on cultural differences in communication/understanding in the workplace.  
 
 **_Organization_**
-* Organize and keep various records for AC usage at plant.
+* Evaluate office for areas needing improvement, and then initiate and oversee changes to meet federal and state standards.
 * Constructed various office forms including estimates, marketing materials, and other business forms.
 * Analyze various operations data to make recommendations to streamline processes and procedures.
-* Oversee all aspects of OSHA safety requirements for 3 companies; research and write policies, conduct training, and make sure all OSHA standards are met or exceeded. 
+* Oversee all aspects of OSHA safety requirements for 3 companies; research and write policies, conduct training, and make sure all OSHA standards are met or exceeded.  
+
+**WORK EXPERIENCE**  
+
+**Administrative Field/Plant Assistant/Saftey Officer** _Geneva Construction_, Aurora, IL.........2014-Present  
+**Personnel Coordinator** _Maxim Healthcare_, Des Plaines, IL.....................................................2013-2014  
+**Business/Office Manager** _Damico Paving_, St. Charles, IL.......................................................2007-2013  
+**Signal Support System Specialist & Combat Lifesaver** _U.S. Army_........................................2000-2008 
