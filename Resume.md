@@ -10,13 +10,13 @@
 **EDUCATION**
 
 **_Bachelor's of Arts Degree_**  
-DePaul University, Chicago................................................................March 2017
+DePaul University, Chicago..................................................................................March 2017
 
 **_Associate's of Arts Degree - Honors Graduate_**  
-Waubonsee Community College, Sugar Grove, IL..............................................December 2011
+Waubonsee Community College, Sugar Grove, IL...............................................December 2011
 
 **_Russian Language and Culture_**  
-Novosibirsk State University, Akademgordok, Novosibirsk, Russia............................June-Sept 2006
+Novosibirsk State University, Akademgordok, Novosibirsk, Russia.....................June-Sept 2006
 
 **DEMONSTRATED SKILLS**
 
