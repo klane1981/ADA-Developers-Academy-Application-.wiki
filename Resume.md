@@ -42,7 +42,7 @@ Novosibirsk State University, Akademgordok, Novosibirsk, Russia.................
 
 **WORK EXPERIENCE**  
 
-**Administrative Field/Plant Assistant/Saftey Officer** _Geneva Construction_, Aurora, IL.........2014-Present  
-**Personnel Coordinator** _Maxim Healthcare_, Des Plaines, IL.....................................................2013-2014  
-**Business/Office Manager** _Damico Paving_, St. Charles, IL.......................................................2007-2013  
-**Signal Support System Specialist & Combat Lifesaver** _U.S. Army_........................................2000-2008 
+**Administrative Field/Plant Assistant/Saftey Officer** _Geneva Construction_, Aurora, IL.......2014-Present  
+**Personnel Coordinator** _Maxim Healthcare_, Des Plaines, IL...................................................2013-2014  
+**Business/Office Manager** _Damico Paving_, St. Charles, IL.....................................................2007-2013  
+**Signal Support System Specialist & Combat Lifesaver** _U.S. Army_......................................2000-2008 
