@@ -5,7 +5,7 @@
 * Highly motivated professional with over 10 years of project management and office experience in varied work settings. Over three years of entrepreneurial experience after starting and managing a start-up business.    
 * Consistently commended by management for strong work ethics, fine attention to detail, and critical thinking/problem solving skills.
 * _Operation Iraqi Freedom_ Veteran - U.S. Army.  
-* Multicultural; basic to moderate understanding of Hispanic, Middle Eastern, Russian, and Southeast Asian cultures; works well with diverse groups; collegiate study focusing on international perspectives.
+* Multicultural; basic to moderate understanding of Hispanic, Middle Eastern, Russian, and Southeast Asian cultures and languages; works well with diverse groups; collegiate study focusing on international perspectives.
 
 **EDUCATION**
 
