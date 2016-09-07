@@ -2,7 +2,7 @@
 >###:house_with_garden: 425 Franklin St, Batavia, IL 60510   :phone: 630-885-3922   :email: kristinlane05@gmail.com
 
 **SUMMARY OF QUALIFICATIONS**  
-* Highly motivated professional with over 10 years of project management and office experience in varied work settings. Over three years of entrepreneurial experience after starting and managing a start-up business.    
+* Highly motivated professional with over 10 years of project management and office experience in varied work settings. Over three years of entrepreneurial experience after starting and managing a business.    
 * Consistently commended by management for strong work ethics, fine attention to detail, and critical thinking/problem solving skills.
 * _Operation Iraqi Freedom_ Veteran - U.S. Army.  
 * Multicultural; basic to moderate understanding of Hispanic, Middle Eastern, Russian, and Southeast Asian cultures and languages; works well with diverse groups; collegiate study focusing on international perspectives.
